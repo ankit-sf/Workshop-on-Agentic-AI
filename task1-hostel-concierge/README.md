@@ -1,3 +1,8 @@
+# Github link: 
+https://github.com/ankit-sf/Workshop-on-Agentic-AI
+
+
+
 # Sunrise Hostel Concierge (Task 1)
 
 Multi-agent system: an **orchestrator** talks to the guest and delegates to two **specialists** (Booking, Kitchen). Each specialist gets its tools from an **MCP server**. Mock data is in `data/` (fictional).
