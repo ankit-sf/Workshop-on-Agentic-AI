@@ -1,0 +1,8 @@
+{
+  "guests": [
+    {"id": "G001", "name": "Asha Verma", "room": "305", "check_in": "2026-12-05", "checkout": "2026-12-08", "status": "checked-in"},
+    {"id": "G002", "name": "Rahul Mehta", "room": "204", "check_in": "2026-12-06", "checkout": "2026-12-08", "status": "checked-in"},
+    {"id": "G003", "name": "Priya xyz", "room": "110", "check_in": "2026-11-25", "checkout": "2026-11-29", "status": "checked-out"},
+    {"id": "G004", "name": "Andy Abc", "room": "412", "check_in": "2026-12-12", "checkout": "2026-12-15", "status": "booked"}
+  ]
+}

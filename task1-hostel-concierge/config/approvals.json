@@ -1,0 +1,3 @@
+{
+  "require_approval": ["request_booking_change", "place_order"]
+}

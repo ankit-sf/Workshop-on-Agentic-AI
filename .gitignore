@@ -1,0 +1,47 @@
+# ===== Common =====
+# macOS
+.DS_Store
+
+# Secrets and local config (API keys, credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Editor
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/settings.json
+.idea/
+
+# Vendored dependencies
+vendor/
+
+# ===== Task 1: hostel-concierge (Python) =====
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Build and cache files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Note: task1-hostel-concierge/traces/ is intentionally NOT ignored (it is a deliverable).
+
+# ===== Task 2: incident-response-n8n =====
+# Local n8n data and exports you do not want to commit
+.n8n/
+*.n8n-local.json
+
+# Note: workflow/shopnow_incident_response.json and sheet/*.csv are intentionally NOT ignored (deliverables).
+
+# ===== Node (in case a JS tool is added later) =====
+node_modules/
+npm-debug.log*
